@@ -4,7 +4,7 @@ A web application built with **Laravel 10** for managing integrated business ope
 
 Built with a **multi-level approval workflow** (Staff submits → Admin approves), making it a great fit for small-to-medium manufacturing/trading businesses that need tight control over financial records and stock accuracy.
 
-## ✨ Key Features
+## Key Features
 
 - **Inventory & Warehouse Management** — track product stock per warehouse, stock movement history, and stock adjustments.
 - **Purchases** — record purchase transactions from suppliers, complete with a submit & approval workflow handled by Admin.
@@ -21,7 +21,7 @@ Built with a **multi-level approval workflow** (Staff submits → Admin approves
   - **Staff**: handles daily operational input (stock, purchases, production, sales, AR/AP payments).
 - **Dashboard** — summary of cash, receivables, payables, and sales charts (Admin only).
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** PHP 8.1+, Laravel 10
 - **Database:** MySQL
@@ -29,7 +29,7 @@ Built with a **multi-level approval workflow** (Staff submits → Admin approves
 - **Authentication:** Laravel Sanctum
 - **Testing:** PHPUnit
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Requirements
 - PHP >= 8.1
@@ -86,9 +86,9 @@ Built with a **multi-level approval workflow** (Staff submits → Admin approves
 | Admin | `admin`  | `password` |
 | Staff | `staff`  | `password` |
 
-> ⚠️ Change the default passwords before using this in a production environment.
+> Change the default passwords before using this in a production environment.
 
-## 📁 Module Structure
+## Module Structure
 
 ```
 app/Http/Controllers/
@@ -107,13 +107,13 @@ app/Http/Controllers/
 └── ActivityLogController.php      # System activity log
 ```
 
-## 🧪 Testing
+## Testing
 
 Run unit & feature tests with PHPUnit:
 ```bash
 php artisan test
 ```
 
-## 📄 License
+## License
 
 This project was built for learning/academic purposes. Feel free to adjust the license as needed.
